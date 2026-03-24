@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aquire.tn | Buy and Sell Online Businesses</title>
+    <meta
+      name="description"
+      content="Aquire.tn is an Arabic-first marketplace to buy and sell profitable online businesses with verified buyers, secure workflows, and faster closings."
+    />
+    <meta name="robots" content="index, follow" />
+    <meta property="og:title" content="Aquire.tn - Marketplace for Digital Business Acquisitions" />
+    <meta
+      property="og:description"
+      content="Browse vetted listings, connect with funded buyers, and close business acquisitions safely."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="background-noise" aria-hidden="true"></div>
+
+    <header class="topbar">
+      <a class="brand" href="#">Aquire.tn</a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#market" data-i18n="navListings"></a>
+        <a href="#how" data-i18n="navHow"></a>
+        <a href="#testimonials" data-i18n="navTestimonials"></a>
+        <a href="#pricing" data-i18n="navPricing"></a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-switch" role="group" aria-label="Language selector">
+          <button class="lang-btn active" type="button" data-lang="ar">AR</button>
+          <button class="lang-btn" type="button" data-lang="fr">FR</button>
+        </div>
+        <a class="btn btn-ghost" href="#" data-i18n="login"></a>
+        <a class="btn" href="#" data-i18n="join"></a>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero section">
+        <div class="hero-copy reveal">
+          <p class="eyebrow" data-i18n="heroEyebrow"></p>
+          <h1 data-i18n="heroTitle"></h1>
+          <p class="lead" data-i18n="heroLead"></p>
+
+          <div class="hero-cta">
+            <a class="btn" href="#market" data-i18n="heroPrimary"></a>
+            <a class="btn btn-ghost" href="#sell" data-i18n="heroSecondary"></a>
+          </div>
+
+          <div class="quick-stats" id="quick-stats"></div>
+        </div>
+
+        <aside class="hero-panel reveal" aria-label="Live metrics">
+          <p class="mini-label" data-i18n="panelLabel"></p>
+          <ul class="panel-list" id="panel-list"></ul>
+          <div class="secure-strip">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span data-i18n="panelSecure"></span>
+          </div>
+        </aside>
+      </section>
+
+      <section class="ticker-wrap">
+        <div class="ticker-track" id="ticker-track"></div>
+      </section>
+
+      <section id="market" class="section">
+        <div class="section-head reveal">
+          <p class="eyebrow" data-i18n="marketEyebrow"></p>
+          <h2 data-i18n="marketTitle"></h2>
+        </div>
+
+        <div class="filter-row reveal" id="filter-row"></div>
+        <div class="listing-grid" id="listing-grid"></div>
+      </section>
+
+      <section id="sell" class="section split-section">
+        <article class="split-card reveal">
+          <p class="eyebrow" data-i18n="buyersEyebrow"></p>
+          <h3 data-i18n="buyersTitle"></h3>
+          <p data-i18n="buyersLead"></p>
+          <ul class="clean-list" id="buyers-list"></ul>
+        </article>
+
+        <article class="split-card reveal">
+          <p class="eyebrow" data-i18n="sellersEyebrow"></p>
+          <h3 data-i18n="sellersTitle"></h3>
+          <p data-i18n="sellersLead"></p>
+          <ul class="clean-list" id="sellers-list"></ul>
+        </article>
+      </section>
+
+      <section id="how" class="section">
+        <div class="section-head reveal">
+          <p class="eyebrow" data-i18n="howEyebrow"></p>
+          <h2 data-i18n="howTitle"></h2>
+        </div>
+        <ol class="steps" id="steps-list"></ol>
+      </section>
+
+      <section id="testimonials" class="section testimonials">
+        <div class="section-head reveal">
+          <p class="eyebrow" data-i18n="testimonialsEyebrow"></p>
+          <h2 data-i18n="testimonialsTitle"></h2>
+        </div>
+        <div class="quote-grid" id="quote-grid"></div>
+      </section>
+
+      <section id="pricing" class="section final-cta reveal">
+        <h2 data-i18n="finalTitle"></h2>
+        <p data-i18n="finalLead"></p>
+        <div class="hero-cta">
+          <a class="btn" href="#" data-i18n="finalPrimary"></a>
+          <a class="btn btn-ghost" href="#" data-i18n="finalSecondary"></a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>Aquire.tn</p>
+      <a href="#" data-i18n="footerHelp"></a>
+      <a href="#" data-i18n="footerBlog"></a>
+      <a href="#" data-i18n="footerResources"></a>
+      <a href="mailto:support@aquire.tn">support@aquire.tn</a>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
